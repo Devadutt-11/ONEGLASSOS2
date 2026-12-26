@@ -28,7 +28,11 @@
         <div class="apps">
             <div class="spider" id="spider">
                 <img src="Spider-Man Web Notes Icon.png" alt="Spider App">
-                <p>Spider</p>
+                <p>Spider note</p>
+            </div>
+            <div class="teriminal" id="terminal">
+                <img src="Neon Cyberpunk Command Prompt.png" alt="Terminal App">
+                <p>Terminal</p>
             </div>
             <div class="window" id="noteswindow">
                 <div class="window-header" id="notesheader">
@@ -36,9 +40,36 @@
                     <button class="close-button" id="notesclose">X</button>
                 </div>
                 <div class="window-content">
-                    <textarea id="notesarea" placeholder="Write your notes here..."></textarea>
-                </div>
-            </div>
+                    <div class="notes-sidebar">
+                        <div class="notes-sidebar-header">
+                            <span>Notes</span>
+                            <button class="add-note-button" id="newnote">+</button>
+                        </div>
+                        <div id="noteslist" class="notes-list"></div>
+                  </div>
+                  <div class="notes-editor">
+                     <input type="text" id="notestitle" placeholder="Note Title">
+
+
+                            
+                      <textarea id="notesarea" placeholder="Write your notes here..."></textarea>
+                     <button id="deleteNote">Delete Note</button>
+                  </div>
+              </div>
+           </div>
+              <div class="window" id="terminalwindow">
+                    <div class="window-header" id="terminalwindowheader">
+                        <p>Terminal</p>
+                        <button class="close-button" id="terminalclose">X</button>
+                  </div>
+                  <div class="window-content" id ="terminalContent">
+                     <div id="terminalOuput" >
+                         <p>Welcome to the terminal!</p>
+                      </div>
+                     <input type="text" id="terminalInput" placeholder="Enter command...">
+                   </div>
+             </div>
+            
         </div>
     </body>
 </html>
